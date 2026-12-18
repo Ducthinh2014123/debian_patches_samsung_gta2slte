@@ -1,8 +1,8 @@
-# Ubuntu 24.04 Kernel & Driver Patch Releases — Samsung SM-T385 (`gta2slte`)
+# Debian 13 (Trixie) & Ubuntu 24.04 Kernel & Driver Patch Releases — Samsung SM-T385 (`gta2slte`)
 
-Welcome! This repository hosts **lightweight kernel & driver patch packages (`.zip`)** distributed via **GitHub Releases** for **Ubuntu 24.04 (Noble) ARM64 Desktop & Server** on the **Samsung Galaxy Tab A 8.0 (2017) LTE (`SM-T385` / `gta2slte`, Qualcomm MSM8917)**.
+Welcome! This repository hosts **lightweight kernel & driver patch packages (`.zip`)** distributed via **GitHub Releases** for **Debian 13 (Trixie) & Ubuntu 24.04 (Noble) ARM64** on the **Samsung Galaxy Tab A 8.0 (2017) LTE (`SM-T385` / `gta2slte`, Qualcomm MSM8917)**.
 
-*Tiếng Việt:* Chào mừng! Kho lưu trữ này cung cấp các **gói bản vá kernel và driver dung lượng nhỏ (`.zip`)**, được phân phối qua **GitHub Releases**, dành cho **Ubuntu 24.04 (Noble) ARM64 Desktop & Server** trên thiết bị **Samsung Galaxy Tab A 8.0 (2017) LTE (`SM-T385` / `gta2slte`, Qualcomm MSM8917)**.
+*Tiếng Việt:* Chào mừng! Kho lưu trữ này cung cấp các **gói bản vá kernel và driver dung lượng nhỏ (`.zip`)**, được phân phối qua **GitHub Releases**, dành cho **Debian 13 (Trixie) & Ubuntu 24.04 (Noble) ARM64** trên thiết bị **Samsung Galaxy Tab A 8.0 (2017) LTE (`SM-T385` / `gta2slte`, Qualcomm MSM8917)**.
 
 Instead of re-downloading the full 6 GB microSD image every time a kernel fix or driver tweak lands, you can grab a small `.zip` from the **Releases** page and apply it directly.
 
