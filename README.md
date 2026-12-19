@@ -8,7 +8,7 @@ Instead of re-downloading the full 6 GB microSD image every time a kernel fix or
 
 *Tiếng Việt:* Thay vì phải tải lại toàn bộ file image 6 GB mỗi khi có bản sửa lỗi kernel hay driver mới, bạn chỉ cần tải một file `.zip` nhẹ trên mục **Releases** và áp dụng trực tiếp.
 
-Related Debian repositories (`debian-13` Trixie XFCE):
+Related Debian repositories (`debian-13` Trixie XFCE, `debian-12-gnome` Bookworm GNOME 43, `debian-13-server` Trixie Server):
 - Kernel & DTS: [`debian_kernel_samsung_msm8937`](https://github.com/Ducthinh2014123/debian_kernel_samsung_msm8937)
 - Device configs & multi-boot scripts: [`debian_device_samsung_gta2slte`](https://github.com/Ducthinh2014123/debian_device_samsung_gta2slte)
 - Firmware extractor & switcher apps: [`debian_vendor_samsung_gta2slte`](https://github.com/Ducthinh2014123/debian_vendor_samsung_gta2slte)
@@ -74,6 +74,8 @@ heimdall flash --RECOVERY lk2nd-gta2slte.img
 | **Ubuntu 24.04 LXQt (Lightweight)** | `gta2slte-lxqt` | `ubuntu` | `ubuntu` | `ssh ubuntu@10.15.19.82` |
 | **Ubuntu 24.04 Server** | `gta2slte-server` | `ubuntu` | `ubuntu` | `ssh ubuntu@10.15.19.82` |
 | **Debian 13 (Trixie) XFCE** | `gta2slte-debian` | `debian` | `debian` | `ssh debian@10.15.19.82` |
+| **Debian 12 (Bookworm) GNOME 43** | `gta2slte-debian-gnome` | `debian` | `debian` | `ssh debian@10.15.19.82` |
+| **Debian 13 (Trixie) Server** | `gta2slte-debian-server` | `debian` | `debian` | `ssh debian@10.15.19.82` |
 
 > **Tip:** Change the default password after first login with `passwd` (especially on Server before exposing it on your network). Both Desktop and Server have `sudo` enabled for `ubuntu`.
 > *Tiếng Việt:* **Mẹo:** Đổi mật khẩu mặc định ngay sau lần đăng nhập đầu bằng lệnh `passwd` (đặc biệt trên bản Server). Cả Desktop và Server đều đã cấp sẵn quyền `sudo` cho user `ubuntu`.
